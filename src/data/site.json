@@ -49,5 +49,8 @@
   "contact": {
     "endpoint": ""
   },
-  "nameSet": true
+  "nameSet": true,
+  "professional": {
+    "phone": "01632 960 456"
+  }
 }
